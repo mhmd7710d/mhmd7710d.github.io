@@ -1,28 +1,7 @@
-# كلمة وحكاية — قصص ألماني قصيرة
+# mhmd7710d.github.io
 
-كورس قصص ألماني بالعربي، مستوى A1.1. كل قصة فيها صوت بطيء وصوت عادي، كلمات بالعربي،
-أسئلة بتصحح نفسها، وعبارات بتتقال بصوتك.
+This repository now holds only a redirect. The course site lives at:
 
-الموقع بيشتغل زي ما هو من غير أي build: `index.html` + `main.css` + `main.js` + مجلد `assets`.
+https://mhmd7710d.github.io/deutsch-wie-die-deutschen/
 
-## الملفات
-
-- `index.html` — الصفحة اللي بتفتح. فيها سطر صغير بيوصل الراوتر الداخلي بالصفحة.
-- `main.css` — التنسيق.
-- `main.js` — الكود والقصص كلها.
-- `assets/` — الأصوات (mp3) والخطوط.
-
-## التشغيل محليًا
-
-افتح `index.html` من أي سيرفر ستاتيك، مثلًا:
-
-```
-python3 -m http.server 8000
-```
-
-وبعدين افتح `http://localhost:8000`.
-
-## ملاحظة
-
-الملفات دي هي نسخة الموقع الجاهزة للنشر. تعديل القصص بيتعمل في المشروع الأصلي
-وبعدها بتتصدر نسخة جديدة هنا.
+The site itself is in the `deutsch-wie-die-deutschen` repository.
